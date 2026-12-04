@@ -454,6 +454,27 @@
       vertical-align: middle;
       white-space: nowrap;
     }
+    /* 구역 카드 수 · 머리말 요약 */
+    .zone-count {
+      margin: -14px 0 14px;
+      padding: 0 4px;
+      color: var(--primary);
+      font-size: 0.9em;
+      font-weight: 700;
+    }
+    .summary-line {
+      margin: 0 0 6px;
+      font-size: 1.02em;
+    }
+    .summary-desc {
+      margin: 0;
+      font-size: 0.92em;
+      color: var(--text-muted);
+    }
+    .toc-count {
+      color: var(--text-muted);
+      font-weight: 400;
+    }
   </style>
 </head>
 <body>
@@ -489,7 +510,9 @@
     <header class="page-header">
       <h1>장애인학대·차별 및 정책 이슈 아카이브</h1>
       <div class="meta-info">
-        기준일: 2026년 12월 4일 | 대상: 권익옹호기관 동료 및 신입 직원 실무 참고용 | 분류: 1부 장애인복지법 제59조의9 법정 학대 유형 · 2부 장애인차별금지 및 권리구제 등에 관한 법률 영역별 차별 · 3부 판결·결정례 · 4부 법령·조례·예산
+        <p class="summary-line"><strong>카드 92장</strong> · 19개 구역 · 최근 갱신 2026. 12. 4. (이번 배치 19장)</p>
+        <p class="summary-desc">대상: 권익옹호기관 동료 및 신입 직원 실무 참고용 | 분류: 1부 장애인복지법 제59조의9 법정 학대 유형 · 2부 장애인차별금지 및 권리구제 등에 관한 법률 영역별 차별 · 3부 판결·결정례 · 4부 법령·조례·예산</p>
+        <p class="summary-desc" id="summary-updated">기준일: 2026년 12월 4일</p>
       </div>
     </header>
 
@@ -776,6 +799,7 @@
       <!-- Part 1. 장애인 학대 사건 (장애인복지법 법정 6대 학대 유형) -->
       <section id="sec-physical" class="category-section" data-group="abuse">
         <h2>1. 신체적 학대</h2>
+        <p class="zone-count">카드 8장</p>
         <p class="category-desc">폭행, 상해, 가혹행위, 불법 감금 및 신체 구속 등 물리적 유형력을 행사하여 신체적 손상이나 고통을 주는 행위와 관련된 주요 사건입니다(「장애인복지법」 제2조 제3항, 제59조의9 제2호·제5호).</p>
 
         <article id="case-saekdongwon-phys" class="case-card" data-added="2026-11-22">
@@ -932,6 +956,7 @@
 
       <section id="sec-emotional" class="category-section" data-group="abuse">
         <h2>2. 정서적 학대</h2>
+        <p class="zone-count">카드 3장</p>
         <p class="category-desc">언어적 폭력, 모욕, 따돌림, 배변·외출 등 기본적 욕구 무시, 학대 장면 목격 등으로 정신건강 및 발달에 해를 끼치는 행위와 관련된 주요 사건입니다(「장애인복지법」 제2조 제3항, 제59조의9 제6호).</p>
 
                 <article id="case-psych-nude-emotional" class="case-card" data-added="2026-11-29">
@@ -987,6 +1012,7 @@
 
       <section id="sec-sexual" class="category-section" data-group="abuse">
         <h2>3. 성적 학대</h2>
+        <p class="zone-count">카드 4장</p>
         <p class="category-desc">성폭력, 강제추행, 그루밍, 의사에 반한 신체 촬영·유포 및 온라인 성적 착취 등 성적 자기결정권을 침해하는 행위와 관련된 주요 사건입니다(「장애인복지법」 제2조 제3항, 제59조의9 제1호, 「성폭력처벌법」 제6조).</p>
 
                 <article id="case-standard-workshop-sex" class="case-card" data-added="2026-11-29">
@@ -1062,6 +1088,7 @@
 
       <section id="sec-economic" class="category-section" data-group="abuse">
         <h2>4. 경제적 착취</h2>
+        <p class="zone-count">카드 4장</p>
         <p class="category-desc">장애인의 재산, 공적 급여(수급비·장애인연금 등)를 가로채거나 정당한 대가 없이 노동력을 착취하는 행위와 관련된 주요 사건입니다(「장애인복지법」 제2조 제3항, 제59조의9 제2의2호·제7호).</p>
 
                 <article id="case-loan-identity-theft-intellectual" class="case-card" data-added="2026-12-01">
@@ -1132,6 +1159,7 @@
 
       <section id="sec-abandonment" class="category-section" data-group="abuse">
         <h2>5. 유기</h2>
+        <p class="zone-count">카드 1장</p>
         <p class="category-desc">보호·감독 의무가 있는 자가 장애인을 의도적으로 버리거나 연락·왕래를 단절하는 행위와 관련된 기준입니다(「장애인복지법」 제2조 제3항, 제59조의9 제3호 전단).</p>
 
         <article id="case-abandonment-note" class="case-card" data-added="2026-11-28">
@@ -1148,6 +1176,7 @@
 
       <section id="sec-neglect" class="category-section" data-group="abuse">
         <h2>6. 방임</h2>
+        <p class="zone-count">카드 2장</p>
         <p class="category-desc">보호의무자 또는 시설 종사자가 의식주, 위생, 필요한 의료적 처치, 안전 보호를 소홀히 하거나 돌봄 의무를 타인에게 전가하는 행위와 관련된 주요 사건입니다(「장애인복지법」 제2조 제3항, 제59조의9 제3호 후단).</p>
 
         <article id="case-cheonggu-neg" class="case-card" data-added="2026-11-22">
@@ -1187,6 +1216,7 @@
       <!-- Part 2. 장애인 차별 사건 (장애인차별금지 및 권리구제 등에 관한 법률 영역별) -->
       <section id="sec-labor" class="category-section" data-group="discrimination">
         <h2>7. 고용·직업에서의 차별</h2>
+        <p class="zone-count">카드 3장 · 이번 배치 2장</p>
         <p class="category-desc">모집·채용, 임금·복리후생, 교육·배치·승진, 정년·퇴직·해고에서의 차별과 장애인 의무고용·공공일자리 제도를 둘러싼 쟁점입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제10조~제12조, 「장애인고용촉진 및 직업재활법」).</p>
 
                 <article id="auto-54ce21d2094e" class="case-card" data-key="54ce21d2094e" data-added="2026-12-04">
@@ -1242,6 +1272,7 @@
 
       <section id="sec-education" class="category-section" data-group="discrimination">
         <h2>8. 교육에서의 차별</h2>
+        <p class="zone-count">카드 11장 · 이번 배치 10장</p>
         <p class="category-desc">장애학생의 입학·수업·평가·전학 등 교육 기회에서의 차별과 특수교육 지원(통학·보조인력) 쟁점입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제13조, 「장애인 등에 대한 특수교육법」).</p>
         <article id="case-intlschool-education" class="case-card" data-added="2026-11-29">
           <h3>외국인학교 발달장애 아동 등교 거부·교육보조인력 불허 — 인권위 차별 결정과 법원의 적법 판단</h3>
@@ -1446,6 +1477,7 @@
 
       <section id="sec-access" class="category-section" data-group="discrimination">
         <h2>9. 재화·용역·시설·이동에서의 차별</h2>
+        <p class="zone-count">카드 8장 · 이번 배치 1장</p>
         <p class="category-desc">재화와 용역의 제공, 토지·건물의 매매·임대, 금융상품, 시설물의 접근·이용, 이동 및 교통수단에서의 차별입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제15조~제19조, 「장애인·노인·임산부 등의 편의증진 보장에 관한 법률」, 「교통약자의 이동편의 증진법」).</p>
 
                                 <article id="auto-387e1a040c5c" class="case-card" data-key="387e1a040c5c" data-added="2026-12-04">
@@ -1586,6 +1618,7 @@
 
       <section id="sec-info" class="category-section" data-group="discrimination">
         <h2>10. 정보접근·의사소통에서의 차별</h2>
+        <p class="zone-count">카드 5장 · 이번 배치 1장</p>
         <p class="category-desc">무인정보단말기(키오스크), 웹·문서 접근성, 발달장애인 쉬운 정보, 수어·점자 제공 및 인공지능(AI) 알고리즘 차별과 관련된 쟁점입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제20조~제23조, 「디지털포용법」 제19조~제21조).</p>
 
                         <article id="auto-c42e6c88003e" class="case-card" data-key="c42e6c88003e" data-added="2026-12-04">
@@ -1673,6 +1706,7 @@
 
       <section id="sec-justice" class="category-section" data-group="discrimination">
         <h2>11. 사법·행정절차·참정권에서의 차별</h2>
+        <p class="zone-count">카드 5장</p>
         <p class="category-desc">경찰 수사, 재판, 교정시설 수용, 투표 및 권리구제 기관 접근 과정에서의 정당한 편의 제공과 절차적 권리 보장 쟁점입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제26조·제27조, UN CRPD 제12조·제13조·제29조).</p>
 
         <article id="case-statement-justice" class="case-card" data-added="2026-11-22">
@@ -1762,6 +1796,7 @@
       <!-- Part 2b. 12구역(복지·보건·문화·가족에서의 차별) — 2026-11-29 첫 카드 (위키 검토 대기 반영) -->
       <section id="sec-welfare" class="category-section" data-group="discrimination">
         <h2>12. 복지·보건·문화·가족에서의 차별</h2>
+        <p class="zone-count">카드 5장 · 이번 배치 2장</p>
         <p class="category-desc">복지시설·복지서비스, 활동지원·자립지원, 의료·건강보험, 문화·예술·체육·여가, 가족·가정에서의 차별 쟁점입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제4조, 제24조(문화·예술활동), 제25조(체육활동), 제30조(가족·가정·복지시설 등), 제31조(건강권), UN CRPD 제19조·제25조·제28조·제30조).</p>
 
                         <article id="auto-33b966372d69" class="case-card" data-key="33b966372d69" data-added="2026-12-04">
@@ -1853,6 +1888,7 @@
       <!-- Part 3. 판결·결정례 (법령 해석·위법 판단) -->
       <section id="sec-decision-high" class="category-section" data-group="decisions">
         <h2>13. 헌재·대법원 결정</h2>
+        <p class="zone-count">카드 7장</p>
         <p class="category-desc">헌법재판소의 위헌·합헌 결정과 대법원(전원합의체 포함) 판결로서 법령의 해석이나 존폐를 정한 결정입니다. 개별 사건의 형사·민사 책임 판단은 해당 사건 구역에 두고, 제도를 정한 결정만 이 구역에 넣습니다.</p>
 
         <article id="case-65age-policy" class="case-card" data-added="2026-11-22">
@@ -1985,6 +2021,7 @@
       <!-- Part 3b. 14구역(법원 판결)·15구역(인권위·행정심판) — 2026-11-28 첫 카드 (비판 검토 반영 15:10) -->
       <section id="sec-decision-court" class="category-section" data-group="decisions">
         <h2>14. 법원 판결</h2>
+        <p class="zone-count">카드 3장</p>
         <p class="category-desc">개별 사건의 형사·민사 책임과 이행을 정한 법원 판결입니다. 법령의 해석이나 존폐를 정한 헌법재판소·대법원 결정은 13번 구역에 둡니다.</p>
 
                 <article id="case-bf-cert-bribe" class="case-card" data-added="2026-11-29">
@@ -2051,6 +2088,7 @@
 
       <section id="sec-decision-rights" class="category-section" data-group="decisions">
         <h2>15. 인권위·행정심판</h2>
+        <p class="zone-count">카드 7장 · 이번 배치 2장</p>
         <p class="category-desc">국가인권위원회의 진정 결정·제도개선 권고와 행정심판위원회의 행정심판 재결입니다. 국가인권위원회의 처분에 대한 행정심판은 같은 위원회에 두는 행정심판위원회가 심리·재결합니다(「행정심판법」 제6조 제1항 제3호). 교육 분야 인권위 진정 결정은 8구역(교육에서의 차별)에 함께 있습니다.</p>
 
         <article id="case-nhrc-voting-assist-insult" class="case-card" data-added="2026-11-29">
@@ -2188,6 +2226,7 @@
       <!-- Part 4. 법령·조례·예산 (제도 동향) -->
       <section id="sec-statute" class="category-section" data-group="statutes">
         <h2>16. 법령·입법</h2>
+        <p class="zone-count">카드 4장</p>
         <p class="category-desc">법률·시행령·시행규칙의 제정·개정과 법률안 발의·심사 동향입니다.</p>
 
                 <article id="case-abuse-report-bill" class="case-card" data-added="2026-11-29">
@@ -2261,6 +2300,7 @@
       <!-- Part 4b. 17구역(조례·자치법규) — 2026-11-29 첫 카드 (위키 검토 대기 반영) -->
       <section id="sec-ordinance" class="category-section" data-group="statutes">
         <h2>17. 조례·자치법규</h2>
+        <p class="zone-count">카드 1장</p>
         <p class="category-desc">지방자치단체 조례·규칙의 제정·개정과 자치법규에 따른 권리 보장 동향입니다.</p>
 
         <article id="case-suseong-ordinance" class="case-card" data-added="2026-11-29">
@@ -2285,6 +2325,7 @@
 
       <section id="sec-budget" class="category-section" data-group="statutes">
         <h2>18. 예산·재정</h2>
+        <p class="zone-count">카드 6장</p>
         <p class="category-desc">정부·지방자치단체 예산안, 추가경정예산, 기금, 고용부담금 등 재정 쟁점입니다.</p>
 
                                 <article id="case-daegu-2027-disability-budget" class="case-card" data-added="2026-12-01">
@@ -2389,6 +2430,7 @@
 
       <section id="sec-admin" class="category-section" data-group="statutes">
         <h2>19. 행정·집행</h2>
+        <p class="zone-count">카드 5장 · 이번 배치 1장</p>
         <p class="category-desc">실태조사·실태점검, 지침, 시행계획·기본계획, 사업 운영, 관리·감독 등 법령과 예산의 집행 단계 쟁점입니다.</p>
 
                         <article id="auto-14bb7f9d9162" class="case-card" data-key="14bb7f9d9162" data-added="2026-12-04">
@@ -2524,6 +2566,51 @@
 
       function isLatestBatch(card) {
         return card.getAttribute('data-added') === latestDate;
+      }
+
+
+      // 구역·머리말 카드 수를 실제 DOM에서 다시 계산한다(새 카드가 들어와도 낡지 않게)
+      function refreshCounts() {
+        let total = 0;
+        const perSection = [];
+        sections.forEach(function(sec) {
+          const secCards = sec.querySelectorAll('.case-card');
+          let nnew = 0;
+          secCards.forEach(function(c) {
+            if (isLatestBatch(c)) { nnew++; }
+          });
+          total += secCards.length;
+          perSection.push([sec, secCards.length, nnew]);
+
+          const label = sec.querySelector('.zone-count');
+          if (label) {
+            label.textContent = '카드 ' + secCards.length + '장' + (nnew ? ' · 이번 배치 ' + nnew + '장' : '');
+          }
+        });
+
+        // 목차 요약에 카드 수 표시
+        document.querySelectorAll('.toc details').forEach(function(d) {
+          const sum = d.querySelector('summary');
+          if (!sum) { return; }
+          if (!sum.dataset.base) { sum.dataset.base = sum.textContent.trim(); }
+          const secLink = d.querySelector('a[href^="#sec-"]');
+          if (!secLink) { return; }
+          const sec = document.querySelector(secLink.getAttribute('href'));
+          if (!sec) { return; }
+          const n = sec.querySelectorAll('.case-card').length;
+          sum.textContent = sum.dataset.base;
+          const span = document.createElement('span');
+          span.className = 'toc-count';
+          span.textContent = ' (' + n + '장)';
+          sum.appendChild(span);
+        });
+
+        // 머리말 요약
+        const line = document.querySelector('.summary-line');
+        if (line) {
+          line.innerHTML = '<strong>카드 ' + total + '장</strong> · ' + sections.length
+            + '개 구역 · 최근 갱신 ' + shortDate(latestDate) + ' (이번 배치 ' + document.querySelectorAll('.new-badge').length + '장)';
+        }
       }
 
       function initRecent() {
@@ -2666,6 +2753,7 @@
 
       // 최근 업데이트 표시를 먼저 만들고, 항목 수를 실제 값으로 계산한다
       initRecent();
+      refreshCounts();
       applyFilterAndSearch();
     })();
   </script>

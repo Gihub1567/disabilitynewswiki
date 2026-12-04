@@ -399,6 +399,61 @@
         grid-column: 2;
       }
     }
+    /* 최근 업데이트 패널 · 신규 표시 */
+    .recent-updates {
+      background: var(--surface-alt);
+      border: 2px solid var(--primary);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin: 0 0 26px;
+    }
+    .recent-updates h2 {
+      margin: 0 0 8px;
+      font-size: 1.16em;
+      color: #ffffff;
+      border: 0;
+      padding: 0;
+    }
+    .recent-note {
+      color: var(--text-muted);
+      font-size: 0.93em;
+      margin: 0 0 12px;
+    }
+    .recent-list {
+      margin: 0;
+      padding-left: 1.5em;
+    }
+    .recent-list li {
+      margin: 8px 0;
+    }
+    .recent-list time {
+      font-weight: 700;
+      color: var(--primary);
+      margin-right: 6px;
+    }
+    .recent-zone {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 0 8px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.86em;
+    }
+    .new-badge {
+      display: inline-block;
+      margin-right: 10px;
+      padding: 1px 7px;
+      border: 2px solid var(--primary);
+      border-radius: 4px;
+      color: var(--primary);
+      background: var(--primary-bg);
+      font-size: 0.78em;
+      font-weight: 700;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
   </style>
 </head>
 <body>
@@ -422,6 +477,7 @@
         <button type="button" class="btn filter-btn" data-filter="discrimination" aria-pressed="false">2부. 차별 사건</button>
         <button type="button" class="btn filter-btn" data-filter="decisions" aria-pressed="false">3부. 판결·결정례</button>
         <button type="button" class="btn filter-btn" data-filter="statutes" aria-pressed="false">4부. 법령·조례·예산</button>
+        <button type="button" class="btn filter-btn" data-filter="recent" aria-pressed="false">최근 업로드분</button>
       </div>
       <div class="toolbar-row">
         <label for="search-input" class="toolbar-label">사건·법령 키워드 검색:</label>
@@ -438,6 +494,21 @@
     </header>
 
     <main id="main-content">
+
+      <section class="recent-updates" id="recent-updates" aria-labelledby="recent-title">
+        <h2 id="recent-title">최근 업데이트</h2>
+        <p class="recent-note" id="recent-note">카드에 기록된 추가일을 기준으로 가장 최근에 올라온 8건입니다.</p>
+        <ol class="recent-list" id="recent-list">
+          <li><time datetime="2026-12-04">2026. 12. 4.</time> <a href="#auto-54ce21d2094e">세종시교육청 장애인 교원 8명 모집에 1명 합격…7명 미충원</a> <span class="recent-zone">7. 고용·직업에서의 차별</span></li>
+          <li><time datetime="2026-12-04">2026. 12. 4.</time> <a href="#auto-08f989fbcc59">연말마다 고용 불안 내몰리는 장애인들... 일자리 2년 연속 제한에 1년 계약 만료</a> <span class="recent-zone">7. 고용·직업에서의 차별</span></li>
+          <li><time datetime="2026-12-04">2026. 12. 4.</time> <a href="#case-broadcast-school-sign-language-2025">예산 미편성을 이유로 방송통신중학교 청각장애 학생의 수어 통역을 거부한 행위를 차별로 인정한 결정 — 국가인권위원회 권고</a> <span class="recent-zone">8. 교육에서의 차별</span></li>
+          <li><time datetime="2026-12-04">2026. 12. 4.</time> <a href="#case-school-violence-committee-accommodation-2025">학교폭력 사안 조사·심의에 특수교사 참여를 거부한 것을 편의제공 거부로 인정한 결정 — 국가인권위원회 권고</a> <span class="recent-zone">8. 교육에서의 차별</span></li>
+          <li><time datetime="2026-12-04">2026. 12. 4.</time> <a href="#case-special-school-placement-refusal-2025">특수학교 배치는 차별로 보지 않되 교육감에게 특수학급 증설 예산을 권고한 결정 — 국가인권위원회 기각 및 정책권고</a> <span class="recent-zone">8. 교육에서의 차별</span></li>
+          <li><time datetime="2026-12-04">2026. 12. 4.</time> <a href="#case-afterschool-horse-riding-2024">방과후학교 승마교실의 분리 수업과 교육보조인력 비용 전가를 차별로 인정한 결정 — 국가인권위원회 권고</a> <span class="recent-zone">8. 교육에서의 차별</span></li>
+          <li><time datetime="2026-12-04">2026. 12. 4.</time> <a href="#case-special-edu-assistant-2021">1:1 전담 특수교육 보조인력 미제공 진정은 기각하되 교육감에게 보조인력 확충을 권고한 결정 — 국가인권위원회 기각 및 권고</a> <span class="recent-zone">8. 교육에서의 차별</span></li>
+          <li><time datetime="2026-12-04">2026. 12. 4.</time> <a href="#case-special-class-refusal-2018">교육감의 지원 약속에도 특수학급 설치를 거부해 중증장애 학생의 전학을 사실상 막은 행위를 차별로 인정한 결정 — 국가인권위원회 권고</a> <span class="recent-zone">8. 교육에서의 차별</span></li>
+        </ol>
+      </section>
       
       <nav class="toc" id="toc" aria-label="전체 목차">
         <h2>전체 목차 (구역 이름을 눌러 펼치기)</h2>
@@ -707,7 +778,7 @@
         <h2>1. 신체적 학대</h2>
         <p class="category-desc">폭행, 상해, 가혹행위, 불법 감금 및 신체 구속 등 물리적 유형력을 행사하여 신체적 손상이나 고통을 주는 행위와 관련된 주요 사건입니다(「장애인복지법」 제2조 제3항, 제59조의9 제2호·제5호).</p>
 
-        <article id="case-saekdongwon-phys" class="case-card">
+        <article id="case-saekdongwon-phys" class="case-card" data-added="2026-11-22">
           <h3>인천 강화군 거주시설 '색동원' 시설장·종사자 상습 폭행 및 결박 사건</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">장애인 거주시설 학대 감시체계와 권익옹호기관 직권조사권 법제화</span> <span class="note-ref">시설 폐쇄 후 전원 뺑뺑이와 자립지원 공백 — 반구대병원·색동원·태연재활원</span></li>
@@ -736,7 +807,7 @@
           </ul>
         </article>
 
-        <article id="case-dawon-phys" class="case-card">
+        <article id="case-dawon-phys" class="case-card" data-added="2026-11-22">
           <h3>인천 연수구 '다원발달센터' 228회 상습 폭행 사건</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">인천 다원발달센터 228회 학대 판결 및 배변방해 정서학대 쟁점</span></li>
@@ -752,7 +823,7 @@
           </ul>
         </article>
 
-        <article id="case-haetteuneun-phys" class="case-card">
+        <article id="case-haetteuneun-phys" class="case-card" data-added="2026-11-22">
           <h3>세종 거주시설 '해뜨는집' 전치 12주 중상해 및 부실수사 재수사 사건</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">세종 해뜨는집 거주시설 학대 재수사 구속 송치와 진술조력인 동석 의무</span></li>
@@ -769,7 +840,7 @@
           </ul>
         </article>
 
-        <article id="case-wonhospital-phys" class="case-card">
+        <article id="case-wonhospital-phys" class="case-card" data-added="2026-11-22">
           <h3>인천 미추홀구 정신의료기관 '원병원' 장기 불법 감금 및 연속 사망 사건</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">인천 원병원 불법 감금 및 연속 사망 사태</span> <span class="note-ref">시설 폐쇄 후 전원 뺑뺑이와 자립지원 공백 — 반구대병원·색동원·태연재활원</span></li>
@@ -788,7 +859,7 @@
           </ul>
         </article>
 
-        <article id="case-yegawon-phys" class="case-card">
+        <article id="case-yegawon-phys" class="case-card" data-added="2026-11-22">
           <h3>경기 성남 거주시설 '예가원' 종사자 반복 폭행 사망 사건 — 생활지도원 2명 추가 학대·운영법인 송치, 사회복지사 1심 징역 6년·10년 취업제한</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">성남 거주시설 중증장애인 폭행 사망 사건</span></li>
@@ -808,7 +879,7 @@
           </ul>
         </article>
 
-        <article id="case-gyemyeongwon-phys" class="case-card">
+        <article id="case-gyemyeongwon-phys" class="case-card" data-added="2026-11-22">
           <h3>거주시설 '계명원' 입소자 가혹행위 및 비리 의혹 사건</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">장애인거주시설 계명원 학대·비리 의혹과 수사 지연</span></li>
@@ -824,7 +895,7 @@
           </ul>
         </article>
 
-        <article id="case-yeouido-phys" class="case-card">
+        <article id="case-yeouido-phys" class="case-card" data-added="2026-11-22">
           <h3>지적장애인 집단 가혹행위 2심 실형 판결 사건</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">지적장애인 집단 가혹행위 항소심 판결과 장애 이용 범죄 양형</span></li>
@@ -840,7 +911,7 @@
           </ul>
         </article>
 
-        <article id="case-family-prison" class="case-card">
+        <article id="case-family-prison" class="case-card" data-added="2026-11-22">
           <h3>가족에 의한 상습 폭행 및 서울구치소 휠체어 압수 인권침해 사안</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">장애가 있는 고령 어머니 상습폭행 판결</span> <span class="note-ref">서울구치소 휠체어 압수 및 가혹행위 인권위 진정</span></li>
@@ -863,7 +934,7 @@
         <h2>2. 정서적 학대</h2>
         <p class="category-desc">언어적 폭력, 모욕, 따돌림, 배변·외출 등 기본적 욕구 무시, 학대 장면 목격 등으로 정신건강 및 발달에 해를 끼치는 행위와 관련된 주요 사건입니다(「장애인복지법」 제2조 제3항, 제59조의9 제6호).</p>
 
-                <article id="case-psych-nude-emotional" class="case-card">
+                <article id="case-psych-nude-emotional" class="case-card" data-added="2026-11-29">
           <h3>충남 정신요양시설 입소자 알몸 노출·줄 세우기 인권침해 의혹</h3>
           <ul>
             <li><strong>사건 개요:</strong> 2026년 11월 20일 JTBC '사건반장'이 충남의 한 정신요양시설에서 입소자 인권침해가 수년째 이어지고 있다는 근무자 제보를 보도했습니다. 제보자에 따르면 시설은 일주일에 두 차례 위생 관리 격의 목욕을 진행하면서 남성 입소자를 알몸 상태로 복도에 줄 세웠습니다. 공개된 폐쇄회로(CC)TV 영상에는 수십 명의 남성 입소자가 나체로 복도에 줄 맞춰 앉아 있다가 차례가 되면 욕실로 들어가는 모습이 담겼습니다. 해당 시설에는 정신장애인 100여 명이 입소해 있고 평균 연령대는 60~70대이며, 영상은 모두 2026년에 촬영된 것으로 알려졌습니다. 시설장은 최근에서야 문제를 알게 돼 관련 직원을 장애인 옹호기관에 신고했다고 밝혔고, 충남 인권센터가 조사에 착수했습니다.</li>
@@ -878,7 +949,7 @@
           </ul>
         </article>
 
-<article id="case-kimchangmin-emo" class="case-card">
+<article id="case-kimchangmin-emo" class="case-card" data-added="2026-11-22">
           <h3>고(故) 김창민 감독 살해 사건과 목격 장애아동 정서적 학대 유죄 인정 판결</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">고 김창민 감독 사건 1심 선고와 목격 장애아동 정서적 학대 인정</span></li>
@@ -895,7 +966,7 @@
           </ul>
         </article>
 
-        <article id="case-dawon-emo" class="case-card">
+        <article id="case-dawon-emo" class="case-card" data-added="2026-11-22">
           <h3>인천 연수구 '다원발달센터' 배변 의사 표현 묵살 및 방치 쟁점</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">인천 다원발달센터 228회 학대 판결 및 배변방해 정서학대 쟁점</span></li>
@@ -918,7 +989,7 @@
         <h2>3. 성적 학대</h2>
         <p class="category-desc">성폭력, 강제추행, 그루밍, 의사에 반한 신체 촬영·유포 및 온라인 성적 착취 등 성적 자기결정권을 침해하는 행위와 관련된 주요 사건입니다(「장애인복지법」 제2조 제3항, 제59조의9 제1호, 「성폭력처벌법」 제6조).</p>
 
-                <article id="case-standard-workshop-sex" class="case-card">
+                <article id="case-standard-workshop-sex" class="case-card" data-added="2026-11-29">
                   <h3>인천 장애인 표준사업장 전 임원 지적장애 직원 성폭행 1심 — 징역 9년·취업제한 10년</h3>
                   <ul>
                     <li><strong>관련 노트:</strong> <span class="note-ref">인천 표준사업장 전 임원 장애인 성폭행 1심 판결</span></li>
@@ -935,7 +1006,7 @@
                     </li>
                   </ul>
                 </article>
-<article id="case-saekdongwon-sex" class="case-card">
+<article id="case-saekdongwon-sex" class="case-card" data-added="2026-11-22">
           <h3>인천 강화군 거주시설 '색동원' 시설장 상습 성폭력 사건</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">장애인 거주시설 학대 감시체계와 권익옹호기관 직권조사권 법제화</span> <span class="note-ref">시설 폐쇄 후 전원 뺑뺑이와 자립지원 공백 — 반구대병원·색동원·태연재활원</span></li>
@@ -952,7 +1023,7 @@
           </ul>
         </article>
 
-        <article id="case-kagwang-sex" class="case-card">
+        <article id="case-kagwang-sex" class="case-card" data-added="2026-11-22">
           <h3>유튜버 '카광' 등 온라인 방송 장애인 학대·성적 착취 의혹 사건</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">온라인 장애인 학대 신고 급증과 권익옹호기관 피해자 확인 공백</span></li>
@@ -970,7 +1041,7 @@
           </ul>
         </article>
 
-        <article id="case-siloam-sex" class="case-card">
+        <article id="case-siloam-sex" class="case-card" data-added="2026-11-22">
           <h3>부산 '실로암의집' 피해생존자 진실규명 신청 사건 (성추행·폭행·감금)</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">실로암의집 피해생존자 진실규명 신청과 시설 학대 구조</span></li>
@@ -993,7 +1064,7 @@
         <h2>4. 경제적 착취</h2>
         <p class="category-desc">장애인의 재산, 공적 급여(수급비·장애인연금 등)를 가로채거나 정당한 대가 없이 노동력을 착취하는 행위와 관련된 주요 사건입니다(「장애인복지법」 제2조 제3항, 제59조의9 제2의2호·제7호).</p>
 
-                <article id="case-loan-identity-theft-intellectual" class="case-card">
+                <article id="case-loan-identity-theft-intellectual" class="case-card" data-added="2026-12-01">
           <h3>지적장애 모자 명의도용 대출사기 — 휴대전화 판매점 업주 구속기소와 채무부존재확인 소송 과제</h3>
           <ul>
             <li><strong>사건:</strong> 광주지방공소청 2026년 7월 구속기소(컴퓨터등사용사기·준사기·사전자기록등위작·위작사전자기록등행사) · 결심 공판에서 징역 5년 구형 · 1심 선고 2026. 12. 10. 광주지방법원 예정 · 피고인 휴대전화 판매점 업주 A(46) · 사건번호는 보도에 미표기</li>
@@ -1010,7 +1081,7 @@
           </ul>
         </article>
 
-<article id="case-nephew-econ" class="case-card">
+<article id="case-nephew-econ" class="case-card" data-added="2026-11-22">
           <h3>가족(조카)에 의한 중증장애인 수당·수급비 4천만 원 갈취 대법원 파기환송 판결</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">가족에 의한 경제적 착취 학대와 공갈 포괄일죄 법리 — 대법원 파기환송</span></li>
@@ -1026,7 +1097,7 @@
           </ul>
         </article>
 
-        <article id="case-saltfarm-econ" class="case-card">
+        <article id="case-saltfarm-econ" class="case-card" data-added="2026-11-22">
           <h3>전남 영광 염전 장애인 3명 노동력 착취 및 감금 실형 판결</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">염전 노동착취·감금 사건 실형 판결과 취약장애인 착취 구조</span></li>
@@ -1042,7 +1113,7 @@
           </ul>
         </article>
 
-        <article id="case-saekdongwon-econ" class="case-card">
+        <article id="case-saekdongwon-econ" class="case-card" data-added="2026-11-22">
           <h3>인천 강화군 '색동원' 전 시설장 보조금·기숙사비 횡령 추가 기소 사건</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">장애인 거주시설 학대 감시체계와 권익옹호기관 직권조사권 법제화</span></li>
@@ -1063,7 +1134,7 @@
         <h2>5. 유기</h2>
         <p class="category-desc">보호·감독 의무가 있는 자가 장애인을 의도적으로 버리거나 연락·왕래를 단절하는 행위와 관련된 기준입니다(「장애인복지법」 제2조 제3항, 제59조의9 제3호 전단).</p>
 
-        <article id="case-abandonment-note" class="case-card">
+        <article id="case-abandonment-note" class="case-card" data-added="2026-11-28">
           <h3>유기 유형 아카이브 현황 및 실무 기준</h3>
           <ul>
             <li><strong>현재 아카이브 상태:</strong> 현재 보관함 내 개별 위키 노트로 독립 정리된 순수 '유기' 단독 사건은 없으나, 거주시설 입소 후 가족과의 단절 및 방치 사례가 아래 방임 및 시설 폐쇄 후 전원 공백 노트들과 복합적으로 연결되어 있습니다.</li>
@@ -1079,7 +1150,7 @@
         <h2>6. 방임</h2>
         <p class="category-desc">보호의무자 또는 시설 종사자가 의식주, 위생, 필요한 의료적 처치, 안전 보호를 소홀히 하거나 돌봄 의무를 타인에게 전가하는 행위와 관련된 주요 사건입니다(「장애인복지법」 제2조 제3항, 제59조의9 제3호 후단).</p>
 
-        <article id="case-cheonggu-neg" class="case-card">
+        <article id="case-cheonggu-neg" class="case-card" data-added="2026-11-22">
           <h3>대구 '청구재활원' 입소인 간 돌봄 전가 및 급식·보호 방임 판정 사건</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">대구 청구재활원 입소인 돌봄 전가 학대 판정</span></li>
@@ -1095,7 +1166,7 @@
           </ul>
         </article>
 
-        <article id="case-wonhospital-neg" class="case-card">
+        <article id="case-wonhospital-neg" class="case-card" data-added="2026-11-22">
           <h3>인천 미추홀구 '원병원' 격리실 의료 처치 방임 및 사망 사건</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">인천 원병원 불법 감금 및 연속 사망 사태</span></li>
@@ -1118,7 +1189,7 @@
         <h2>7. 고용·직업에서의 차별</h2>
         <p class="category-desc">모집·채용, 임금·복리후생, 교육·배치·승진, 정년·퇴직·해고에서의 차별과 장애인 의무고용·공공일자리 제도를 둘러싼 쟁점입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제10조~제12조, 「장애인고용촉진 및 직업재활법」).</p>
 
-                <article id="auto-54ce21d2094e" class="case-card" data-key="54ce21d2094e">
+                <article id="auto-54ce21d2094e" class="case-card" data-key="54ce21d2094e" data-added="2026-12-04">
           <h3>세종시교육청 장애인 교원 8명 모집에 1명 합격…7명 미충원</h3>
           <ul>
             <li><strong>추가일:</strong> 2026-12-04 · 일일 브리핑 반영 (분류: 7. 고용·직업에서의 차별) — 원문 보도일 2026.12.03 (브리핑 지식화 B)</li>
@@ -1134,7 +1205,7 @@
           </ul>
         </article>
 
-        <article id="auto-08f989fbcc59" class="case-card" data-key="08f989fbcc59">
+        <article id="auto-08f989fbcc59" class="case-card" data-key="08f989fbcc59" data-added="2026-12-04">
           <h3>연말마다 고용 불안 내몰리는 장애인들... 일자리 2년 연속 제한에 1년 계약 만료</h3>
           <ul>
             <li><strong>추가일:</strong> 2026-12-04 · 일일 브리핑 반영 (분류: 7. 고용·직업에서의 차별) — 원문 보도일 2026.12.02 (브리핑 지식화 B)</li>
@@ -1150,7 +1221,7 @@
           </ul>
         </article>
 
-<article id="case-korail-labor" class="case-card">
+<article id="case-korail-labor" class="case-card" data-added="2026-11-22">
           <h3>코레일 장애인 제한경쟁채용 최종합격자 시력 기준 불합격 취소 공익소송</h3>
           <ul>
             <li><strong>관련 브리핑·노트:</strong> <span class="note-ref">2026년 10월 29일 일일 브리핑</span> <span class="note-ref">20 법률·정책·판례 MOC</span></li>
@@ -1172,7 +1243,7 @@
       <section id="sec-education" class="category-section" data-group="discrimination">
         <h2>8. 교육에서의 차별</h2>
         <p class="category-desc">장애학생의 입학·수업·평가·전학 등 교육 기회에서의 차별과 특수교육 지원(통학·보조인력) 쟁점입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제13조, 「장애인 등에 대한 특수교육법」).</p>
-        <article id="case-intlschool-education" class="case-card">
+        <article id="case-intlschool-education" class="case-card" data-added="2026-11-29">
           <h3>외국인학교 발달장애 아동 등교 거부·교육보조인력 불허 — 인권위 차별 결정과 법원의 적법 판단</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 23진정0067200 결정(결정문 2023. 11. 2., 인권위 발표 2023. 12. 19., 처분 통지 2023. 12. 29.) · 서울행정법원 2025. 1. 23. 선고 2024구합59350 판결 · 서울고등법원 제8-1행정부 2026. 1. 16. 선고 2025누6062-1 판결(재판장 정총령, 조진구·이영창)로 원고 항소 모두 기각(검찰총장 고발조치 취소청구 부분은 부적법 각하)</li>
@@ -1190,7 +1261,7 @@
             </li>
           </ul>
         </article>
-                <article id="case-broadcast-school-sign-language-2025" class="case-card">
+                <article id="case-broadcast-school-sign-language-2025" class="case-card" data-added="2026-12-04">
           <h3>예산 미편성을 이유로 방송통신중학교 청각장애 학생의 수어 통역을 거부한 행위를 차별로 인정한 결정 — 국가인권위원회 권고</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2025. 12. 29. 결정 · 진정 25진정0077500(게시판 표기 25-진정-0077500) · 사건명 '통신학교의 청각장애인 편의제공 거부' · 인권위 결정은 확정 개념이 없고, 권고 이행 여부는 확인되지 않음</li>
@@ -1208,7 +1279,7 @@
           </ul>
         </article>
 
-                <article id="case-school-violence-committee-accommodation-2025" class="case-card">
+                <article id="case-school-violence-committee-accommodation-2025" class="case-card" data-added="2026-12-04">
           <h3>학교폭력 사안 조사·심의에 특수교사 참여를 거부한 것을 편의제공 거부로 인정한 결정 — 국가인권위원회 권고</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2025. 4. 16. 결정 · 진정 24진정0820400(게시판 표기 24-진정-0820400) · 사건명 '학교폭력대책심의위원회의 장애학생에 대한 편의제공' · 위원장 남규선, 위원 이한별·강정혜·김용직 · 인권위 결정은 확정 개념이 없고, 권고 이행 여부는 확인되지 않음</li>
@@ -1226,7 +1297,7 @@
           </ul>
         </article>
 
-        <article id="case-special-school-placement-refusal-2025" class="case-card">
+        <article id="case-special-school-placement-refusal-2025" class="case-card" data-added="2026-12-04">
           <h3>특수학교 배치는 차별로 보지 않되 교육감에게 특수학급 증설 예산을 권고한 결정 — 국가인권위원회 기각 및 정책권고</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2025. 2. 25. 결정 · 진정 24진정0830400(게시판 표기 24-진정-0830400) · 사건명 '장애학생에 대한 특수학교 배치불허 차별' · 위원장 남규선, 위원 이한별·강정혜·김용직 · 인권위 결정은 확정 개념이 없고, 권고 이행 여부는 확인되지 않음</li>
@@ -1244,7 +1315,7 @@
           </ul>
         </article>
 
-<article id="case-afterschool-horse-riding-2024" class="case-card">
+<article id="case-afterschool-horse-riding-2024" class="case-card" data-added="2026-12-04">
           <h3>방과후학교 승마교실의 분리 수업과 교육보조인력 비용 전가를 차별로 인정한 결정 — 국가인권위원회 권고</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2024. 12. 20. 결정 · 진정 24진정0200200·24진정0205500 병합(게시판 표기 24-진정-0200200) · 사건명 '자폐성장애인에 대한 방과후학교 승마교실 프로그램 참여 제한' · 인권위 결정은 확정 개념이 없고, 권고 이행 여부는 확인되지 않음</li>
@@ -1262,7 +1333,7 @@
           </ul>
         </article>
 
-        <article id="case-special-edu-assistant-2021" class="case-card">
+        <article id="case-special-edu-assistant-2021" class="case-card" data-added="2026-12-04">
           <h3>1:1 전담 특수교육 보조인력 미제공 진정은 기각하되 교육감에게 보조인력 확충을 권고한 결정 — 국가인권위원회 기각 및 권고</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2021. 12. 16. 결정 · 진정 21진정0172200·21진정0375900 병합(게시판 표기 21-진정-0172200) · 위원장 남규선, 위원 서미화·한석훈 · 인권위 결정은 확정 개념이 없고, 권고 이행 여부는 확인되지 않음</li>
@@ -1280,7 +1351,7 @@
           </ul>
         </article>
 
-        <article id="case-special-class-refusal-2018" class="case-card">
+        <article id="case-special-class-refusal-2018" class="case-card" data-added="2026-12-04">
           <h3>교육감의 지원 약속에도 특수학급 설치를 거부해 중증장애 학생의 전학을 사실상 막은 행위를 차별로 인정한 결정 — 국가인권위원회 권고</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2018. 4. 10. 결정 · 진정 18진정0106400(게시판 표기 18-진정-0106400) · 사건명 '특수학급 설치 거부로 인한 차별' · 인권위 결정은 확정 개념이 없고, 권고 이행 여부는 확인되지 않음</li>
@@ -1298,7 +1369,7 @@
           </ul>
         </article>
 
-                <article id="case-medical-suaction-refusal-2017" class="case-card">
+                <article id="case-medical-suaction-refusal-2017" class="case-card" data-added="2026-12-04">
           <h3>장애학생 가래흡인 지원 거부는 편의제공 거부로 인정 — 나머지 세 가지 진정은 각 기각 — 국가인권위원회 권고 및 일부 기각</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2017. 6. 12. 결정 · 진정 16진정0644000·16진정0649200·16진정0638200·16진정0616200·16진정0568600·16진정0616300·16진정0638400·16진정0567800·16진정0649600 병합(게시판 표기 16-진정-0644000) · 사건명 '장애학생에 대한 의료조치 편의 미제공 등' · 위원장 최혜리, 위원 한수웅·김기중 · 인권위 결정은 확정 개념이 없고, 권고 이행 여부는 확인되지 않음</li>
@@ -1316,7 +1387,7 @@
           </ul>
         </article>
 
-        <article id="case-assault-response-failure-2016" class="case-card">
+        <article id="case-assault-response-failure-2016" class="case-card" data-added="2026-12-04">
           <h3>교사 폭행 뒤 분리·보호자 통보·학교폭력위 개최를 미룬 학교장 — 보호조치 미흡 인정, 법인에 경고 권고 (국가인권위원회)</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2016. 2. 17. 결정 · 진정 15진정0860000(게시판 표기 15-진정-0860000) · 사건명 '폭행피해 장애학생에 대한 보호조치 미흡에 의한 인권침해 등' · 위원장 이경숙, 위원 한위수·이은경 · 결정 유형: 차별 결정이 아닌 인권침해 진정에 대한 구제조치 권고 · 인권위 결정은 확정 개념이 없고, 권고 이행 여부는 확인되지 않음</li>
@@ -1334,7 +1405,7 @@
           </ul>
         </article>
 
-<article id="case-forced-transfer-expulsion-2015" class="case-card">
+<article id="case-forced-transfer-expulsion-2015" class="case-card" data-added="2026-12-04">
           <h3>특수교육대상자 선정 결과가 나오기 전 퇴학을 의결해 장애학생의 전학을 강요한 행위를 차별로 인정한 결정 — 국가인권위원회 권고</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2015. 9. 18. 결정 · 진정 15진정0280500(게시판 표기 15-진정-0280500) · 위원장 이경숙, 위원 한위수·이은경 · 사건명 '장애학생에 대한 전학강요' · 인권위 결정은 확정 개념이 없고, 권고 이행 여부는 확인되지 않음</li>
@@ -1352,7 +1423,7 @@
           </ul>
         </article>
 
-        <article id="case-arts-highschool-audition-2014" class="case-card">
+        <article id="case-arts-highschool-audition-2014" class="case-card" data-added="2026-12-04">
           <h3>예술고 특수교육대상자 실기전형에서 전공자 없는 학내 교사만으로 평가한 것 차별 인정 — 모욕·교육감 책임 주장은 각 기각 (국가인권위원회)</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2014. 12. 16. 결정 · 진정 13진정0787500(게시판 표기 13-진정-0787500) · 사건명 '장애특례전형 실기시험 시 장애인차별 등' · 위원장 장명숙, 위원 한위수·이선애 · 인권위 결정은 확정 개념이 없고, 권고 이행 여부는 확인되지 않음</li>
@@ -1377,7 +1448,7 @@
         <h2>9. 재화·용역·시설·이동에서의 차별</h2>
         <p class="category-desc">재화와 용역의 제공, 토지·건물의 매매·임대, 금융상품, 시설물의 접근·이용, 이동 및 교통수단에서의 차별입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제15조~제19조, 「장애인·노인·임산부 등의 편의증진 보장에 관한 법률」, 「교통약자의 이동편의 증진법」).</p>
 
-                                <article id="auto-387e1a040c5c" class="case-card" data-key="387e1a040c5c">
+                                <article id="auto-387e1a040c5c" class="case-card" data-key="387e1a040c5c" data-added="2026-12-04">
           <h3>휠체어 타고 저상버스 이용해 보니... &quot;탑승거부 사례도&quot;</h3>
           <ul>
             <li><strong>추가일:</strong> 2026-12-04 · 일일 브리핑 반영 (분류: 9. 재화·용역·시설·이동에서의 차별) — 원문 보도일 2026.12.02 (브리핑 지식화 B)</li>
@@ -1393,7 +1464,7 @@
           </ul>
         </article>
 
-<article id="case-gimpo-yeogi-universal-restroom" class="case-card">
+<article id="case-gimpo-yeogi-universal-restroom" class="case-card" data-added="2026-12-01">
                                   <h3>장애인 자립지원 특화형 매입임대주택 '여기가' — 휠체어 동선과 침대형 기저귀 교환대를 갖춘 '모두를 위한 화장실'</h3>
                                   <ul>
                                     <li><strong>사건:</strong> 경기 김포시 양촌읍 장애인 자립지원 특화형 매입임대주택 '여기가'(프리웰 사회복지법인 운영) — 2024년부터 '모두를 위한 화장실' 설치가 시작된 주택, 2026년 7월 집들이 행사, 2026. 11. 16. 현장 취재 · 2026. 11. 30. 보도</li>
@@ -1410,7 +1481,7 @@
                                   </ul>
                                 </article>
 
-                        <article id="case-heritage-accessibility-survey" class="case-card">
+                        <article id="case-heritage-accessibility-survey" class="case-card" data-added="2026-12-01">
           <h3>휠체어 이용 장애인 국가유산 76곳 접근성 실태 조사 — 안전신문고 민원 81건·인권위 진정 9건</h3>
           <ul>
             <li><strong>사건:</strong> 밝은내일IL종합지원센터(대표 최창현)가 2026년 10월부터 11월까지 '국가유산 방문자 여권'을 들고 유네스코 세계유산·주요 유적지·서원·사찰·박물관 등 전국 76곳을 직접 방문한 접근성 실태 조사 · 2026. 11. 30. 결과 공개</li>
@@ -1427,7 +1498,7 @@
           </ul>
         </article>
 
-<article id="case-exam-access-info" class="case-card">
+<article id="case-exam-access-info" class="case-card" data-added="2026-11-29">
           <h3>장애인 수험생 고사장 접근성 정보 부족과 대학별고사 문턱·이동 지원 문제</h3>
           <ul>
             <li><strong>사건 개요:</strong> 2027학년도 대학수학능력시험(2026년 11월 19일 시행)을 마친 장애인 수험생들이 배정된 고사장의 접근성 정보 부족과 이동·시설 접근 문제를 겪고 있다는 지적이 이어졌습니다. 장애인단체 '무의' 홍윤희 이사장은 딸의 수능 경험을 계기로 1년간 학교 접근성 정보를 수집해 국회에 문제를 제기했고, 장애인 화장실 위치 등 기본 정보조차 공개되지 않고 '적정·보통·미설치' 세 가지 구분만으로는 실제 이용 가능성을 판단하기 어려우니 최소한 사진 정보라도 공개돼야 한다고 밝혔습니다(2026년 11월 21일 MBC 보도). 같은 날 뉴시스 보도에 따르면 수능은 장애인 콜택시 등 교통약자 이동지원을 우선 예약으로 이용할 수 있지만 대학별고사는 지역에 따라 달라 실시간 이용 시 몇 시간을 기다려야 하고, 노후 건물은 턱이 높거나 문 간격이 좁아 진입이 어려우며, 2023년 장애인권대학생네트워크(장대넷) 보고서에서는 서울 시내 8개 대학 대부분이 장애학생지원차량을 운영하지 않거나 점자블록이 없었고 지원시설도 규격에 미달한 것으로 나타났습니다. 대학은 요청이 있으면 분리 고사장, 보조인력, 보조공학기기, 수어·문자통역을 제공합니다. 2026 특수교육통계에 따르면 고등학교(특수학교·학급)와 전공과 졸업생 9,567명 중 대학에 진학한 학생은 1,155명(12.1%)에 그쳤고, 전문대학·전공과를 포함한 진학률도 45.6%로 전체 국민 고등교육기관 진학률 77.9%와 큰 격차를 보였습니다.</li>
@@ -1443,7 +1514,7 @@
           </ul>
         </article>
 
-<article id="case-gs25-access" class="case-card">
+<article id="case-gs25-access" class="case-card" data-added="2026-11-22">
           <h3>GS리테일 편의점 출입구 편의시설 확정판결 4년 8개월 불이행과 간접강제 신청</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">GS리테일 편의점 접근권 확정판결 불이행과 간접강제 신청</span></li>
@@ -1460,7 +1531,7 @@
           </ul>
         </article>
 
-        <article id="case-toilet-access" class="case-card">
+        <article id="case-toilet-access" class="case-card" data-added="2026-11-22">
           <h3>소규모 근린생활시설·공중화장실 '유효 접근성' 및 설치기준 개선 권고</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">공중이용시설 장애인 접근권과 편의시설 면적기준 개선 권고</span> <span class="note-ref">장애인 화장실 유효 접근성과 공중화장실 법령 체계</span></li>
@@ -1478,7 +1549,7 @@
           </ul>
         </article>
 
-        <article id="case-calltaxi-access" class="case-card">
+        <article id="case-calltaxi-access" class="case-card" data-added="2026-11-22">
           <h3>특별교통수단(장애인콜택시) 이용 거부 손해배상 판결 및 헌재 재판소원</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">헌법재판소 장애인 이동권 재판소원 공개변론</span> <span class="note-ref">특별교통수단(장애인콜택시) 이용 대상·요금 결정 구조</span></li>
@@ -1495,7 +1566,7 @@
           </ul>
         </article>
 
-        <article id="case-guidedog-access" class="case-card">
+        <article id="case-guidedog-access" class="case-card" data-added="2026-11-22">
           <h3>시각장애인 보조견(안내견) 동반 카페 출입 거부 사건</h3>
           <ul>
             <li><strong>관련 브리핑:</strong> <span class="note-ref">2026년 10월 30일 일일 브리핑</span> <span class="note-ref">2026년 11월 4일 일일 브리핑</span></li>
@@ -1517,7 +1588,7 @@
         <h2>10. 정보접근·의사소통에서의 차별</h2>
         <p class="category-desc">무인정보단말기(키오스크), 웹·문서 접근성, 발달장애인 쉬운 정보, 수어·점자 제공 및 인공지능(AI) 알고리즘 차별과 관련된 쟁점입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제20조~제23조, 「디지털포용법」 제19조~제21조).</p>
 
-                        <article id="auto-c42e6c88003e" class="case-card" data-key="c42e6c88003e">
+                        <article id="auto-c42e6c88003e" class="case-card" data-key="c42e6c88003e" data-added="2026-12-04">
           <h3>장애인용 키오스크 의무화 10개월…&quot;그런 정책 있는 줄도 몰랐다&quot;</h3>
           <ul>
             <li><strong>추가일:</strong> 2026-12-04 · 일일 브리핑 반영 (분류: 10. 정보접근·의사소통에서의 차별) — 원문 보도일 2026.12.03 (브리핑 지식화 B)</li>
@@ -1533,7 +1604,7 @@
           </ul>
         </article>
 
-<article id="case-aac-communication" class="case-card">
+<article id="case-aac-communication" class="case-card" data-added="2026-11-29">
           <h3>장애인 22.4% 의사소통 어려움 — AAC 지원 지역·연령 격차와 한국장총 정책과제</h3>
           <ul>
             <li><strong>사건 개요:</strong> 한국장애인단체총연맹(한국장총)이 장애인의 의사소통 지원 현황과 제도 개선과제를 담은 '장애인정책리포트' 제473호 '당신의 의사소통은 권리입니까? AAC 현황과 과제'를 2026년 11월 20일 발간했습니다. 2023년 장애인 실태조사에 따르면 장애인의 22.4%가 의사소통에 어려움을 겪으며, 장애유형별로 자폐성장애 88.7%, 언어장애 86.7%, 지적장애 72.4% 순으로 높았습니다. 의사소통 보조기기 지원사업이 여러 부처에 분산돼 있고, 보완·대체의사소통(AAC) 기기 활용 중재서비스를 제공하는 지역은 경기 성남시와 전북 남원시 두 곳에 그쳤습니다. 의사소통 권리 증진 조례는 11개 광역자치단체에 마련돼 있지만 의사소통권리증진센터는 서울에서만 운영되고, 언어재활·의사소통 교육도 아동·학령기 중심이어서 성인기 이후에는 지원 기회가 제한됩니다. 한국장총은 국가 차원의 포괄적인 AAC 정책 종합계획 마련 등 5대 정책과제를 제시했습니다.</li>
@@ -1548,7 +1619,7 @@
           </ul>
         </article>
 
-<article id="case-kiosk-info" class="case-card">
+<article id="case-kiosk-info" class="case-card" data-added="2026-11-22">
           <h3>무인정보단말기(키오스크) 접근성 미충족 및 비디지털 대안 창구 쟁점</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">WebAIM 화면낭독기 사용자 설문 11차 — PDF 접근성 85.6%와 다중 스크린리더 점검</span> <span class="note-ref">2026년 10월 23일 일일 브리핑</span></li>
@@ -1564,7 +1635,7 @@
           </ul>
         </article>
 
-        <article id="case-easyread-info" class="case-card">
+        <article id="case-easyread-info" class="case-card" data-added="2026-11-22">
           <h3>발달장애인 쉬운 정보 제공 의무 및 점자 대체자료 납본 사각지대</h3>
           <ul>
             <li><strong>관련 브리핑:</strong> <span class="note-ref">2026년 11월 9일 일일 브리핑</span> <span class="note-ref">2026년 11월 20일 일일 브리핑</span></li>
@@ -1580,7 +1651,7 @@
           </ul>
         </article>
 
-        <article id="case-ai-info" class="case-card">
+        <article id="case-ai-info" class="case-card" data-added="2026-11-22">
           <h3>복지·치안·수능 AI 도입에 따른 장애 차별 및 알고리즘 영향평가 쟁점</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">정당한 편의로서의 AI와 지식노동 참여 — 인식론적 조력</span> <span class="note-ref">장애와 AI 건강형평성 — 당사자 참여와 구조적 장벽</span> <span class="note-ref">복지·돌봄 AI 대전환 로드맵과 장애인 거주시설 스마트 돌봄 도입 쟁점</span></li>
@@ -1604,7 +1675,7 @@
         <h2>11. 사법·행정절차·참정권에서의 차별</h2>
         <p class="category-desc">경찰 수사, 재판, 교정시설 수용, 투표 및 권리구제 기관 접근 과정에서의 정당한 편의 제공과 절차적 권리 보장 쟁점입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제26조·제27조, UN CRPD 제12조·제13조·제29조).</p>
 
-        <article id="case-statement-justice" class="case-card">
+        <article id="case-statement-justice" class="case-card" data-added="2026-11-22">
           <h3>수사·재판 단계 진술조력인 미배치 문제와 '장애인 등 진술조력법' 제정안</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">장애인 등 진술조력법 제정안과 사법절차 의사소통 보장</span> <span class="note-ref">세종 해뜨는집 거주시설 학대 재수사 구속 송치와 진술조력인 동석 의무</span></li>
@@ -1619,7 +1690,7 @@
           </ul>
         </article>
 
-        <article id="case-voting-justice" class="case-card">
+        <article id="case-voting-justice" class="case-card" data-added="2026-11-22">
           <h3>발달장애인 투표보조 거부 및 참정권 보장 쟁점</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">발달장애인 참정권 대법원 계류와 선관위 투표보조 불수용</span></li>
@@ -1634,7 +1705,7 @@
           </ul>
         </article>
 
-        <article id="case-easyread-judgment" class="case-card">
+        <article id="case-easyread-judgment" class="case-card" data-added="2026-11-29">
           <h3>지적장애인 당사자에게 선고한 이해하기 쉬운(이지리드) 판결 (울산지법)</h3>
           <ul>
             <li><strong>사건:</strong> 울산지방법원 민사2단독 2026. 11. 25. 선고(담당 권형관 부장판사) · 지적장애인 당사자가 제기한 대여금 소액사건 · 사건번호·판결문 원문은 보도에 미표기</li>
@@ -1651,7 +1722,7 @@
           </ul>
         </article>
 
-        <article id="case-pension-paper-notice" class="case-card">
+        <article id="case-pension-paper-notice" class="case-card" data-added="2026-11-29">
           <h3>장애인연금 삭감 고지, 전화 요청했는데도 우편만 보내 이의제기 못 해 (용인시)</h3>
           <ul>
             <li><strong>사건:</strong> 경기도 용인시 기흥구청의 장애인연금 삭감 고지(2026년 4월 요청, 2026년 10월 등기우편) · 2026. 11. 20. 장애인차별금지추진연대와 당사자가 국가인권위원회에 차별 진정 · 사건번호 없음(행정 처분·진정 단계)</li>
@@ -1668,7 +1739,7 @@
           </ul>
         </article>
 
-        <article id="case-statement-reanalysis" class="case-card">
+        <article id="case-statement-reanalysis" class="case-card" data-added="2026-11-29">
           <h3>지적장애 피해자 진술 재분석으로 기소된 강제추행 사건 (창원지검 진주·마산지청)</h3>
           <ul>
             <li><strong>사건:</strong> 창원지방공소청(옛 창원지검) 진주지청 형사2부 김채은 검사(변호사시험 12회)가 2025년 5월 차량 등에서의 강제추행 혐의로 불구속 기소 · 2026년 3분기 법과학 우수사례·사법통제 우수사례로 각각 선정 · 사건번호는 보도에 미표기</li>
@@ -1693,7 +1764,7 @@
         <h2>12. 복지·보건·문화·가족에서의 차별</h2>
         <p class="category-desc">복지시설·복지서비스, 활동지원·자립지원, 의료·건강보험, 문화·예술·체육·여가, 가족·가정에서의 차별 쟁점입니다(「장애인차별금지 및 권리구제 등에 관한 법률」 제4조, 제24조(문화·예술활동), 제25조(체육활동), 제30조(가족·가정·복지시설 등), 제31조(건강권), UN CRPD 제19조·제25조·제28조·제30조).</p>
 
-                        <article id="auto-33b966372d69" class="case-card" data-key="33b966372d69">
+                        <article id="auto-33b966372d69" class="case-card" data-key="33b966372d69" data-added="2026-12-04">
           <h3>고립·은둔 경험 장애청년 &quot;관련기관에 찾아가도 지원 받지 못했어요&quot;</h3>
           <ul>
             <li><strong>추가일:</strong> 2026-12-04 · 일일 브리핑 반영 (분류: 12. 복지·보건·문화·가족에서의 차별) — 원문 보도일 2026.12.02 (브리핑 지식화 B)</li>
@@ -1709,7 +1780,7 @@
           </ul>
         </article>
 
-        <article id="auto-758977cb19e0" class="case-card" data-key="758977cb19e0">
+        <article id="auto-758977cb19e0" class="case-card" data-key="758977cb19e0" data-added="2026-12-04">
           <h3>만65세 장애인 &quot;장기요양 강제전환 안 돼&quot; 법원에 집행정지·처분취소 제기</h3>
           <ul>
             <li><strong>추가일:</strong> 2026-12-04 · 일일 브리핑 반영 (분류: 12. 복지·보건·문화·가족에서의 차별) — 원문 보도일 2026.12.01 (브리핑 지식화 B)</li>
@@ -1725,7 +1796,7 @@
           </ul>
         </article>
 
-<article id="case-borderline-intelligence-criteria" class="case-card">
+<article id="case-borderline-intelligence-criteria" class="case-card" data-added="2026-12-01">
                           <h3>서울시 경계선지능인 1천명 데이터 분석 — IQ 70 이상 검사자 147명 중 39.5%가 사회성숙도 기준 미달</h3>
                           <ul>
                             <li><strong>사건:</strong> 서울시 경계선지능인 평생교육지원센터(밈센터) 회원 1000명 데이터 분석 결과 · 2026. 11. 29. 서울시 설명(보도 기준) · 2026. 12. 1. 제5회 정책토론회 개최 예고</li>
@@ -1742,7 +1813,7 @@
                           </ul>
                         </article>
 
-                <article id="case-sarang-house-resettlement" class="case-card">
+                <article id="case-sarang-house-resettlement" class="case-card" data-added="2026-12-01">
           <h3>제주 사랑의집 피해생존자 13명 자립지원 촉구 — 폐쇄 후 24시간 공공돌봄 요구</h3>
           <ul>
             <li><strong>사건:</strong> 2026. 11. 30. 제주도의회 도민카페 기자회견 — '사랑의집 인권참사 피해생존자 13명 전원 자립지원을 위한 공동대책위원회' 및 전국장애인부모연대 제주지부, 전국장애인이동권연대 제주지부, 장애인야학 서귀포지회, 전국장애인차별철폐연대, 전국탈시설장애인연대, 한국뇌병변장애인인권협회 등 참여 · 기자회견 후 위성곤 제주도지사 등과 면담(보도 기준)</li>
@@ -1759,7 +1830,7 @@
           </ul>
         </article>
 
-<article id="case-welfare-allowance-guideline" class="case-card">
+<article id="case-welfare-allowance-guideline" class="case-card" data-added="2026-11-29">
           <h3>장애인복지시설 출신 자립수당 지급거부 소송과 복지부 지침 문제 (서울행정법원)</h3>
           <ul>
             <li><strong>사건:</strong> 서울행정법원 행정7부(재판장 강우찬) 2026. 11. 26. 첫 변론기일 · 변론 종결, 선고기일 2027. 1. 28. 지정 · 원고는 장애인복지시설에서 성장해 성년이 되어 퇴소한 중증장애인 2명, 피고는 서울특별시 서대문구청장 · 사건번호는 보도에 미표기</li>
@@ -1784,7 +1855,7 @@
         <h2>13. 헌재·대법원 결정</h2>
         <p class="category-desc">헌법재판소의 위헌·합헌 결정과 대법원(전원합의체 포함) 판결로서 법령의 해석이나 존폐를 정한 결정입니다. 개별 사건의 형사·민사 책임 판단은 해당 사건 구역에 두고, 제도를 정한 결정만 이 구역에 넣습니다.</p>
 
-        <article id="case-65age-policy" class="case-card">
+        <article id="case-65age-policy" class="case-card" data-added="2026-11-22">
           <h3>만 65세 이상 장애인 활동지원 신규 신청 제한 헌재 7대2 합헌 결정</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">헌재 만 65세 이상 활동지원 신규 신청 제한 합헌 결정과 장애노인 자립생활권</span></li>
@@ -1799,7 +1870,7 @@
           </ul>
         </article>
 
-        <article id="case-access-statecomp" class="case-card">
+        <article id="case-access-statecomp" class="case-card" data-added="2026-11-28">
           <h3>소규모 소매점 편의시설 입법부작위 국가배상</h3>
           <ul>
             <li><strong>사건:</strong> 대법원 2024. 12. 19. 선고 2022다289051 전원합의체 판결(재판장 대법원장 조희대, 주심 대법관 이숙연) · 원심 서울고등법원 2022. 10. 6. 선고 2022나2009024 판결</li>
@@ -1817,7 +1888,7 @@
           </ul>
         </article>
 
-        <article id="case-webaccess-alttxt" class="case-card">
+        <article id="case-webaccess-alttxt" class="case-card" data-added="2026-11-28">
           <h3>온라인 쇼핑몰 대체 텍스트 미제공 차별</h3>
           <ul>
             <li><strong>사건:</strong> 대법원 2026. 3. 12. 선고 2023다255130 판결(대법원 제3부, 공2026상,912) · 원심 서울고등법원 2023. 6. 8. 선고 2021나2013286 판결</li>
@@ -1835,7 +1906,7 @@
           </ul>
         </article>
 
-        <article id="case-calltaxi-seat" class="case-card">
+        <article id="case-calltaxi-seat" class="case-card" data-added="2026-11-28">
           <h3>발달장애인 장애인콜택시 보조석 탑승 제한</h3>
           <ul>
             <li><strong>사건:</strong> 대법원 2025. 6. 12. 선고 2025두32972 판결(대법원 제3부, 재판장 대법관 이흥구, 주심 대법관 노경필) · 원심 서울고등법원 2025. 1. 22. 선고 2023누68076 판결</li>
@@ -1853,7 +1924,7 @@
           </ul>
         </article>
 
-        <article id="case-finance-guardianship" class="case-card">
+        <article id="case-finance-guardianship" class="case-card" data-added="2026-11-28">
           <h3>피한정후견인 우체국 예금 거래 일률 제한</h3>
           <ul>
             <li><strong>사건:</strong> 대법원 2023. 9. 27. 선고 2020다301308 판결(재판장 대법관 천대엽, 주심 대법관 민유숙) · 원심 서울고등법원 2020. 11. 5. 선고 2019나2041059 판결</li>
@@ -1869,7 +1940,7 @@
           </ul>
         </article>
 
-        <article id="case-calltaxi-chapter26" class="case-card">
+        <article id="case-calltaxi-chapter26" class="case-card" data-added="2026-11-28">
           <h3>장애인콜택시 이용 거부에 장애인차별금지법 적용 — 이용대상자 한정 서비스라도 제외 불가(대법원)</h3>
           <ul>
             <li><strong>사건:</strong> 대법원 2025. 9. 25. 선고 2024다207923 판결(대법관 오석준(재판장)·이흥구·노경필·이숙연(주심), 관여 대법관 일치된 의견) · 원심 서울고등법원 2023. 12. 21. 선고 2022나2052639 판결 · 제1심 서울중앙지법 2022. 12. 9. 선고 2022가합512794 판결</li>
@@ -1891,7 +1962,7 @@
           </ul>
         </article>
 
-        <article id="case-massage-const" class="case-card">
+        <article id="case-massage-const" class="case-card" data-added="2026-11-29">
           <h3>시각장애인 안마사 제도 관련 의료법 조항 헌재 8대1 합헌 결정</h3>
           <ul>
             <li><strong>사건:</strong> 헌법재판소 2026. 11. 26. 선고 결정(대심판정) · 무자격 안마 업소 운영자 등이 청구한 헌법소원 · 재판관 8대 1 합헌 · 헌법소원 사건번호는 2021헌마573·2024헌바128(병합, 보도 기준 — 헌법재판소 결정례 공개 목록에는 2026. 11. 29. 현재 미등재)</li>
@@ -1916,7 +1987,7 @@
         <h2>14. 법원 판결</h2>
         <p class="category-desc">개별 사건의 형사·민사 책임과 이행을 정한 법원 판결입니다. 법령의 해석이나 존폐를 정한 헌법재판소·대법원 결정은 13번 구역에 둡니다.</p>
 
-                <article id="case-bf-cert-bribe" class="case-card">
+                <article id="case-bf-cert-bribe" class="case-card" data-added="2026-11-29">
                   <h3>장애인 편의시설 컨설팅 명목 뇌물수수 — 인천지법, 센터 전 간부 징역 4년(1심)</h3>
                   <ul>
                     <li><strong>사건:</strong> 인천지방법원 2026. 11. 24. 선고(형사14부, 손승범 부장판사 — 일부 보도는 '형사14단독'으로 표기). 사건번호는 보도에 없고 판결문 원문을 확보하지 못해 기재하지 못했습니다. 1심 선고이며 항소 여부도 확인되지 않았습니다.</li>
@@ -1935,7 +2006,7 @@
                     </li>
                   </ul>
                 </article>
-<article id="case-calltaxi-eligibility" class="case-card">
+<article id="case-calltaxi-eligibility" class="case-card" data-added="2026-11-28">
           <h3>장애인콜택시 이용대상자 판단 및 이용 거부 차별 (서울고등법원)</h3>
           <ul>
             <li><strong>사건:</strong> 서울고등법원 2023. 12. 21. 선고 2022나2052639 판결(재판장 판사 성지용, 판사 백숙종·유동균) · 제1심 서울중앙지법 2022. 12. 9. 선고 2022가합512794 판결 · 대법원 2025. 9. 25. 선고 2024다207923 판결로 상고기각 확정(상고심 판단과 구역 배치는 13구역 '장애인콜택시 이용 거부에 장애인차별금지법 적용' 카드 참조)</li>
@@ -1955,7 +2026,7 @@
           </ul>
         </article>
 
-        <article id="case-calltaxi-wheelchair-refusal" class="case-card">
+        <article id="case-calltaxi-wheelchair-refusal" class="case-card" data-added="2026-11-28">
           <h3>휠체어 미사용 뇌병변장애인 특별교통수단 승차 거부 손해배상 (수원지법 성남지원·수원고등법원)</h3>
           <ul>
             <li><strong>사건:</strong> 수원고등법원 2020. 12. 3. 선고 2020나13522 판결(재판장 판사 최규홍, 판사 장윤식·전용수) : 확정 · 제1심 수원지방법원 성남지원 2020. 2. 20. 선고 2019가합404160 판결(원고 청구 기각) · 같은 지원 민사5부 2019. 8. 29. 장애인차별행위중지 임시조치 신청 기각</li>
@@ -1982,7 +2053,7 @@
         <h2>15. 인권위·행정심판</h2>
         <p class="category-desc">국가인권위원회의 진정 결정·제도개선 권고와 행정심판위원회의 행정심판 재결입니다. 국가인권위원회의 처분에 대한 행정심판은 같은 위원회에 두는 행정심판위원회가 심리·재결합니다(「행정심판법」 제6조 제1항 제3호). 교육 분야 인권위 진정 결정은 8구역(교육에서의 차별)에 함께 있습니다.</p>
 
-        <article id="case-nhrc-voting-assist-insult" class="case-card">
+        <article id="case-nhrc-voting-assist-insult" class="case-card" data-added="2026-11-29">
           <h3>투표보조를 요청한 발달장애인에게 공개된 장소에서 모욕적 언행 — 발언 부분 권고 (국가인권위원회)</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2026. 9. 21. 결정 · 진정 26진정0532000(결정문 표기, 게시판 표기는 26-진정-0532000) · 사건명 '선거관리원의 발달장애인에 대한 모욕적 언행 등 차별행위' · 위원장 이숙진, 위원 김용직·조숙현·김문정</li>
@@ -2000,7 +2071,7 @@
           </ul>
         </article>
 
-        <article id="case-nhrc-legal-aid-accessibility" class="case-card">
+        <article id="case-nhrc-legal-aid-accessibility" class="case-card" data-added="2026-11-29">
           <h3>대한법률구조공단 사무실 장애인 편의시설 미비 — 진정 기각, 개선 의견표명 (국가인권위원회)</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2026. 1. 30. 결정 · 진정 25진정0017700(게시판 표기 25-진정-0017700) 등 11건 병합(25진정0017400·0017100·0016900·0016800·0015800·0015500·0012900·0013300·0013600·0015400) · 사건명 '공직유관단체의 장애인 접근성 보장 미흡' · 위원장 이숙진, 위원 이한별·김용직·강정혜 · 피진정인은 대한법률구조공단 지소장·출장소장 11명(결정문에서 익명 처리)</li>
@@ -2018,7 +2089,7 @@
           </ul>
         </article>
 
-<article id="case-nhrc-stigma-speech" class="case-card">
+<article id="case-nhrc-stigma-speech" class="case-card" data-added="2026-11-28">
           <h3>'기형적 일자리' 발언 진정 기각 결정과 행정심판 청구</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회(장애인차별소위원회) 2026. 6. 24. 의결 '기각 후 의견표명' 결정(진정 접수 2025. 11. 11.) · 2026. 11. 23. 장애인차별금지추진연대 등이 진정 기각 결정의 취소를 구하여 행정심판 청구</li>
@@ -2041,7 +2112,7 @@
           </ul>
         </article>
 
-        <article id="case-nhrc-calltaxi-restriction" class="case-card">
+        <article id="case-nhrc-calltaxi-restriction" class="case-card" data-added="2026-11-28">
           <h3>특별교통수단 준수사항 위반 2주 이용제한 규정 차별 인정 권고 (국가인권위원회)</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2024. 3. 6. 결정 · 진정 23진정0061500 · 권고 대상은 이동지원센터를 운영하는 공사 사장(보도자료에서 기관명 익명 처리)과 도지사, 시장</li>
@@ -2058,7 +2129,7 @@
           </ul>
         </article>
 
-        <article id="case-nhrc-gwangju-center-privacy" class="case-card">
+        <article id="case-nhrc-gwangju-center-privacy" class="case-card" data-added="2026-11-28">
           <h3>광주 교통약자 이동지원센터 관제프로그램 개인정보 보호 권고 불수용 공표 (국가인권위원회)</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 장애인차별시정위원회 2021. 6. 8. 권고 · 2023. 5. 10. 장애인차별시정위원회 권고이행 심의(피진정인 불수용·광주광역시장 일부수용) · 2023. 6. 2. 보도자료 게시(공표) · 진정 19진정092990, 21진정0180700 병합 · 첨부 익명 결정문 제목상 인권침해 사건</li>
@@ -2075,7 +2146,7 @@
           </ul>
         </article>
 
-                <article id="case-nhrc-policy-integrated-education-2015" class="case-card">
+                <article id="case-nhrc-policy-integrated-education-2015" class="case-card" data-added="2026-12-04">
           <h3>통합교육환경 장애학생 교육권 증진 — 보조인력 확충·특수교원 정원·학교폭력 대책 — 국가인권위원회 정책권고</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 상임위원회 2015. 7. 2. 결정 · 정책권고 15-정책-0014(게시판 표기 15-정책-0014) · 사건명 '통합교육환경에서의 장애인 교육권 증진을 위한 정책권고' · 담당 장애차별조사1과 · 위원장 현병철, 위원 김영혜·유영하·이경숙 · 결정 유형: 정책권고(제도개선) — 진정 사건이 아니어서 당사자·피진정인이 없고, 이행을 강제할 구제조치도 없음</li>
@@ -2093,7 +2164,7 @@
           </ul>
         </article>
 
-        <article id="case-nhrc-policy-early-childhood-2017" class="case-card">
+        <article id="case-nhrc-policy-early-childhood-2017" class="case-card" data-added="2026-12-04">
           <h3>장애 영유아 교육권 증진 — 유아특수교사 정원·특수학급 설치·조기지원 체계 — 국가인권위원회 정책권고</h3>
           <ul>
             <li><strong>사건:</strong> 국가인권위원회 상임위원회 2017. 3. 23. 결정 · 정책권고 17-정책-0022(게시판 표기 17-정책-0022) · 사건명 '장애 영유아 교육권 증진을 위한 정책권고' · 담당 장애차별조사1과 · 결정 유형: 정책권고(제도개선) — 진정 사건이 아니어서 당사자·피진정인이 없고, 이행을 강제할 구제조치도 없음</li>
@@ -2119,7 +2190,7 @@
         <h2>16. 법령·입법</h2>
         <p class="category-desc">법률·시행령·시행규칙의 제정·개정과 법률안 발의·심사 동향입니다.</p>
 
-                <article id="case-abuse-report-bill" class="case-card">
+                <article id="case-abuse-report-bill" class="case-card" data-added="2026-11-29">
           <h3>장애인 학대 조기 발견·보호 강화 법안 2건 발의 — 경찰의 지자체 통보·활동지원인력 신고의무자 추가</h3>
           <ul>
             <li><strong>사건 개요:</strong> 더불어민주당 권칠승(화성병) 의원이 장애인과 장애아동에 대한 학대를 조기에 발견하고 피해자 보호를 강화하기 위한 법률 개정안 2건을 대표 발의했습니다(2026년 11월 22일 보도). 2026년 8월 충남 천안에서 지적장애가 있는 11세 아동이 학대를 당해 숨진 사건이 계기가 되었습니다. 장애인복지법 개정안은 경찰이 장애인학대 의심 정황을 발견하면 기존 장애인권익옹호기관뿐 아니라 관할 지방자치단체에도 그 사실을 통보하도록 하는 내용을 담았습니다. 함께 발의한 아동학대범죄의 처벌 등에 관한 특례법 개정안은 장애인활동지원인력을 아동학대 신고 의무자에 추가하는 것이 골자입니다. 보건복지부 '2025 장애인 학대 현황보고서'에 따르면 지난해 장애인 학대 신고는 6,608건으로 전년보다 9.6% 늘었고, 학대 의심 사례는 3,375건, 학대로 판정된 사례는 1,505건이었습니다. 학대 피해자의 76.2%는 지적장애 또는 자폐성 장애가 있는 발달장애인이었고, 학대 의심 사례 중 신고의무자 신고는 895건으로 전체의 26.5%에 그쳤습니다.</li>
@@ -2134,7 +2205,7 @@
           </ul>
         </article>
 
-<article id="case-actreform-policy" class="case-card">
+<article id="case-actreform-policy" class="case-card" data-added="2026-11-22">
           <h3>장애인권리보장법 시행 준비와 장애인복지법 전부개정안(장애서비스법) 논의</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">장애인복지법 전부개정안과 장애서비스법 전환 — 등록제 폐지·평가기관 분리 논의</span></li>
@@ -2149,7 +2220,7 @@
           </ul>
         </article>
 
-        <article id="case-brain-lesion-legislation" class="case-card">
+        <article id="case-brain-lesion-legislation" class="case-card" data-added="2026-11-29">
           <h3>뇌병변장애인 유형별 칸막이와 지원입법 요구 (한국뇌병변장애인인권협회)</h3>
           <ul>
             <li><strong>사건:</strong> '뇌병변장애인 권리보장 및 지원에 관한 입법 전략 토론회' — 2026. 11. 25. 예고 보도(에이블뉴스) 뒤 2026. 11. 27. 오후 2시 국회 앞 이룸센터에서 개최 · 한국뇌병변장애인인권협회와 서미화·이수진·최혁진 국회의원 공동 주최 · 조한진 대구대 장애학과 교수 좌장 · 보건복지부 장애인자립기반과장 토론 참석 · 협회 '뇌병변장애인 지원입법 실천 결의 선언' 채택(예고 보도 기준)</li>
@@ -2168,7 +2239,7 @@
           </ul>
         </article>
 
-        <article id="case-voting-bill-statute" class="case-card">
+        <article id="case-voting-bill-statute" class="case-card" data-added="2026-11-29">
           <h3>장애인 독립·비밀투표 보장 공직선거법 개정안 발의</h3>
           <ul>
             <li><strong>사건:</strong> 2026. 11. 24. 국민의힘 김예지 의원 대표발의 공직선거법 일부개정법률안</li>
@@ -2192,7 +2263,7 @@
         <h2>17. 조례·자치법규</h2>
         <p class="category-desc">지방자치단체 조례·규칙의 제정·개정과 자치법규에 따른 권리 보장 동향입니다.</p>
 
-        <article id="case-suseong-ordinance" class="case-card">
+        <article id="case-suseong-ordinance" class="case-card" data-added="2026-11-29">
           <h3>대구 수성구의회 시각장애인 문화·여가 지원 조례 추진</h3>
           <ul>
             <li><strong>사건:</strong> 대구광역시 수성구의회 제279회 제2차 정례회(2026년 11월) · 시각장애인 문화·여가활동 지원 조례안 등 5건 소관 상임위원회 통과(2026. 11. 25. 보도) · 시각장애인 문화·예술·체육행사 접근성 조례 발의(2026. 11. 24. 보도, 송현주 수성구의원)</li>
@@ -2216,7 +2287,7 @@
         <h2>18. 예산·재정</h2>
         <p class="category-desc">정부·지방자치단체 예산안, 추가경정예산, 기금, 고용부담금 등 재정 쟁점입니다.</p>
 
-                                <article id="case-daegu-2027-disability-budget" class="case-card">
+                                <article id="case-daegu-2027-disability-budget" class="case-card" data-added="2026-12-01">
           <h3>대구시 2027년 장애인 복지예산 6,300억 원 편성 — 최중증 주말·공휴일 활동지원 전국 첫 도입</h3>
           <ul>
             <li><strong>사건:</strong> 대구시가 2026. 11. 29. 2027년도 장애인 복지 예산을 2026년 5,488억 원 대비 14.8% 증가한 6,300억 원으로 확대 편성해 시의회에 제출했다고 발표</li>
@@ -2232,7 +2303,7 @@
           </ul>
         </article>
 
-<article id="case-employment-fund-budget" class="case-card">
+<article id="case-employment-fund-budget" class="case-card" data-added="2026-11-29">
           <h3>기후노동위 장애인 노동예산 증액 — 장애인고용촉진기금 1조 6,121억 원 미집행 예정과 근로지원인·권리중심공공일자리 확대</h3>
           <ul>
             <li><strong>사건 개요:</strong> 2026년 11월 19일 국회 기후에너지환경노동위원회(기후노동위)가 내년도 예산안 심사를 마치며, 장애인고용촉진 및 직업재활기금(장애인고용촉진기금)에서 장애인 고용 관련 사업으로 편성된 약 9,879억 9,000만 원을 134억 3,900만 원 늘려 1조 14억 2,900만 원으로 증액했습니다. 2027년도 정부 예산안에서 고용노동부는 이 기금 중 1조 6,121억 원을 사업에 쓰지 않고 공공자금관리기금에 예탁하거나 은행에 예치할 계획이었습니다. 기후노동위는 연초부터 근로지원인 예산이 소진돼 중증장애인 노동자가 배치를 기다리는 문제를 해결하기 위해 근로지원인을 1만 2,200명에서 1만 2,500명으로 늘리는 안(정부안 대비 84억 6,000만 원 증가)을 의결하고, 권리중심 중증장애인 맞춤형 공공일자리 제도화를 위한 시범사업에는 17억 9,000만 원을 증액해야 한다고 밝혔습니다. 기획예산처는 장애인고용촉진기금의 지원 목적에 부합하는지 추가 검토가 필요하다는 입장을 보여(연구용역비 2억 원만 반영) 시범사업 예산 확보가 불투명합니다.</li>
@@ -2247,7 +2318,7 @@
           </ul>
         </article>
 
-<article id="case-deinstitution-budget" class="case-card">
+<article id="case-deinstitution-budget" class="case-card" data-added="2026-11-29">
           <h3>장애인의 지역사회 자립 및 주거 전환 지원법 2027년 3월 시행 앞두고 본사업 예산 미반영 — 국회 304억·432억 증액 요구</h3>
           <ul>
             <li><strong>사건 개요:</strong> 2027년 3월 19일 시행을 앞둔 '장애인의 지역사회 자립 및 주거 전환 지원에 관한 법률'의 본사업 예산이 2027년도 정부 예산안에 반영되지 않았습니다(보도 부제 기준으로 정부안 본사업 예산은 0원). 2022년부터 이어진 시범사업 예산(2026년 78억 원)은 정부안에서 사라졌고, 국회 보건복지위원회는 304억 원 증액을 요구했으며, 국회 예산결산특별위원회 예산안조정소위 비공개 심사에서도 여야 의원 17명이 본사업에 필요한 432억 원 편성을 요구했습니다(2026년 11월 23일 한국일보 보도).</li>
@@ -2262,7 +2333,7 @@
           </ul>
         </article>
 
-<article id="case-deinst-policy" class="case-card">
+<article id="case-deinst-policy" class="case-card" data-added="2026-11-22">
           <h3>폐쇄 시설 잔류자 '시설 뺑뺑이'와 지역사회자립법·자립지원 예산 삭감 쟁점</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">시설 폐쇄 후 전원 뺑뺑이와 자립지원 공백 — 반구대병원·색동원·태연재활원</span> <span class="note-ref">2027년 장애인복지예산 자립지원 전액 삭감과 중앙장애인지역사회통합지원센터 예산 미반영</span> <span class="note-ref">장애인지역사회자립법의 CRPD 제19조 입법 번역과 선택적 행정화</span></li>
@@ -2279,7 +2350,7 @@
           </ul>
         </article>
 
-        <article id="case-rightsjob-labor" class="case-card">
+        <article id="case-rightsjob-labor" class="case-card" data-added="2026-11-22">
           <h3>권리중심 중증장애인 맞춤형 공공일자리 예산 삭감 및 조례 재의 요구 사태</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">경기도 권리중심일자리 예산 삭제와 최중증장애인 880명 고용 위기</span> <span class="note-ref">서울시 권리중심공공일자리 조례 재의 요구 사태</span></li>
@@ -2297,7 +2368,7 @@
           </ul>
         </article>
 
-        <article id="case-seoul-budget-2027" class="case-card">
+        <article id="case-seoul-budget-2027" class="case-card" data-added="2026-11-29">
           <h3>서울시 2027년 예산안 장애인 권리예산 축소 규탄과 시의회 농성</h3>
           <ul>
             <li><strong>사건:</strong> 2026. 11. 25. 서울장애인차별철폐연대·서울시장애인자립생활센터협의회 등이 서울시의회에서 1박 2일 농성에 돌입하고 2027년 예산안의 장애인 권리예산 축소를 규탄</li>
@@ -2320,7 +2391,7 @@
         <h2>19. 행정·집행</h2>
         <p class="category-desc">실태조사·실태점검, 지침, 시행계획·기본계획, 사업 운영, 관리·감독 등 법령과 예산의 집행 단계 쟁점입니다.</p>
 
-                        <article id="auto-14bb7f9d9162" class="case-card" data-key="14bb7f9d9162">
+                        <article id="auto-14bb7f9d9162" class="case-card" data-key="14bb7f9d9162" data-added="2026-12-04">
           <h3>진실화해위, 시설수용인 강제 불임·피임시술 직권조사 결정</h3>
           <ul>
             <li><strong>추가일:</strong> 2026-12-04 · 일일 브리핑 반영 (분류: 19. 행정·집행) — 원문 보도일 2026.12.02 (브리핑 지식화 C)</li>
@@ -2336,7 +2407,7 @@
           </ul>
         </article>
 
-<article id="case-cheongnam-psych-inspection" class="case-card">
+<article id="case-cheongnam-psych-inspection" class="case-card" data-added="2026-11-29">
           <h3>충남도, 도내 정신요양시설 10곳 입소자 인권보호 실태 전수점검</h3>
           <ul>
             <li><strong>사건 개요:</strong> 충남도는 입소자 인권 보호와 안전한 생활환경 조성을 위해 도내 정신요양시설 10곳 전체를 대상으로 운영 실태 전수점검을 실시한다고 2026년 11월 23일 밝혔습니다. 이번 점검은 충남 장애인 권익옹호기관이 정신요양시설 입소자에 대한 학대 여부를 확인해 달라며 수사기관에 수사를 의뢰한 데 따른 것입니다. 도는 관할 시군 및 인권 전문기관과 함께 시설 운영실태와 입소자 인권 보호 체계를 종합적으로 살피고, 개선이 필요한 사항은 행정처분 권한이 있는 관할 시군과 협력해 시정하며, 법령 위반이 확인되면 관련 법령에 따라 조치할 방침입니다. 또 시설장과 종사자를 대상으로 한 대면 인권교육을 강화하고, 보건복지부에 폐쇄회로(CC)TV 영상 저장기간 6개월 연장과 행정기관의 영상자료 제출 요구에 대한 법적 근거 마련을 건의하며, 월 1회 불시 점검 정례화를 요청하기로 했습니다.</li>
@@ -2351,7 +2422,7 @@
           </ul>
         </article>
 
-<article id="case-quota-labor" class="case-card">
+<article id="case-quota-labor" class="case-card" data-added="2026-11-22">
           <h3>공공부문·사법부 장애인 의무고용 미이행 및 고용촉진기금 미집행 쟁점 — KBS·진주시 법정기준 미달과 방송 접근권</h3>
           <ul>
             <li><strong>관련 브리핑·노트:</strong> <span class="note-ref">2026년 10월 16일 일일 브리핑</span> <span class="note-ref">2026년 11월 7일 일일 브리핑</span></li>
@@ -2370,7 +2441,7 @@
           </ul>
         </article>
 
-        <article id="case-ilcenter-policy" class="case-card">
+        <article id="case-ilcenter-policy" class="case-card" data-added="2026-11-22">
           <h3>장애인활동지원기관 주민세 종업원분 부과 및 입법 정비 쟁점</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">장애인자립생활센터 주민세 종업원분 소급과세와 환급 근거 부재</span></li>
@@ -2386,7 +2457,7 @@
           </ul>
         </article>
 
-        <article id="case-nhrc-justice" class="case-card">
+        <article id="case-nhrc-justice" class="case-card" data-added="2026-11-22">
           <h3>국가인권위원회 세종 이전 계획 재검토 요구 (접근권 및 독립성)</h3>
           <ul>
             <li><strong>관련 노트:</strong> <span class="note-ref">국가인권위원회 세종 이전 재검토 — 파리원칙 독립성과 장애인 접근성</span></li>
@@ -2422,6 +2493,90 @@
 
       let currentFilter = 'all';
 
+      // ---- 최근 업로드 기준 ----
+      const recentList = document.getElementById('recent-list');
+      const recentNote = document.getElementById('recent-note');
+      const latestDate = (function() {
+        let max = '';
+        cards.forEach(function(card) {
+          const d = card.getAttribute('data-added') || '';
+          if (d > max) { max = d; }
+        });
+        return max;
+      })();
+      const cardTitles = {};
+      cards.forEach(function(card) {
+        const h3 = card.querySelector('h3');
+        cardTitles[card.id] = h3 ? h3.textContent.trim() : card.id;
+      });
+
+      function shortDate(iso) {
+        if (!iso) { return ''; }
+        const p = iso.split('-');
+        return p[0] + '. ' + parseInt(p[1], 10) + '. ' + parseInt(p[2], 10) + '.';
+      }
+
+      function zoneName(card) {
+        const sec = card.closest('.category-section');
+        const h2 = sec ? sec.querySelector('h2') : null;
+        return h2 ? h2.textContent.trim() : '';
+      }
+
+      function isLatestBatch(card) {
+        return card.getAttribute('data-added') === latestDate;
+      }
+
+      function initRecent() {
+        let newCount = 0;
+        cards.forEach(function(card) {
+          if (!isLatestBatch(card)) { return; }
+          newCount++;
+          card.classList.add('is-new');
+          const h3 = card.querySelector('h3');
+          if (h3 && !h3.querySelector('.new-badge')) {
+            const span = document.createElement('span');
+            span.className = 'new-badge';
+            span.textContent = '신규 ' + shortDate(latestDate);
+            h3.insertBefore(span, h3.firstChild);
+            h3.insertBefore(document.createTextNode(' '), span.nextSibling);
+          }
+        });
+
+        if (recentList) {
+          const sorted = Array.prototype.slice.call(cards).sort(function(a, b) {
+            const da = a.getAttribute('data-added') || '';
+            const db = b.getAttribute('data-added') || '';
+            if (da === db) { return 0; }
+            return da < db ? 1 : -1;
+          }).slice(0, 8);
+          while (recentList.firstChild) { recentList.removeChild(recentList.firstChild); }
+          sorted.forEach(function(card) {
+            const d = card.getAttribute('data-added') || '';
+            const li = document.createElement('li');
+            const time = document.createElement('time');
+            time.setAttribute('datetime', d);
+            time.textContent = shortDate(d);
+            li.appendChild(time);
+            li.appendChild(document.createTextNode(' '));
+            const a = document.createElement('a');
+            a.href = '#' + card.id;
+            a.textContent = cardTitles[card.id];
+            li.appendChild(a);
+            const zone = document.createElement('span');
+            zone.className = 'recent-zone';
+            zone.textContent = zoneName(card);
+            li.appendChild(document.createTextNode(' '));
+            li.appendChild(zone);
+            recentList.appendChild(li);
+          });
+          if (recentNote) {
+            recentNote.textContent = '카드에 기록된 추가일 기준 가장 최근 8건입니다. 마지막 업로드일('
+              + shortDate(latestDate) + ')에 추가된 ' + newCount
+              + "건은 목록 제목 앞에 '신규'로 표시되며, 툴바의 '최근 업로드분' 버튼으로 모아 볼 수 있습니다.";
+          }
+        }
+      }
+
       // 고대비 모드 토글
       btnContrast.addEventListener('click', function() {
         const isHigh = document.body.classList.toggle('high-contrast');
@@ -2450,11 +2605,12 @@
       // 필터 및 검색 통합 적용
       function applyFilterAndSearch() {
         const query = searchInput.value.trim().toLowerCase();
+        const recentOnly = (currentFilter === 'recent');
         let visibleCount = 0;
 
         sections.forEach(function(sec) {
           const group = sec.getAttribute('data-group');
-          const groupMatch = (currentFilter === 'all' || currentFilter === group);
+          const groupMatch = recentOnly ? true : (currentFilter === 'all' || currentFilter === group);
 
           if (!groupMatch) {
             sec.classList.add('hidden');
@@ -2466,7 +2622,9 @@
 
           secCards.forEach(function(card) {
             const text = card.textContent.toLowerCase();
-            if (!query || text.includes(query)) {
+            const textMatch = (!query || text.includes(query));
+            const recentMatch = (!recentOnly || isLatestBatch(card));
+            if (textMatch && recentMatch) {
               card.classList.remove('hidden');
               secHasVisibleCard = true;
               visibleCount++;
@@ -2484,6 +2642,8 @@
 
         if (query) {
           searchStatus.textContent = "'" + searchInput.value.trim() + "' 검색 결과: 총 " + visibleCount + "개 항목이 표시됩니다.";
+        } else if (recentOnly) {
+          searchStatus.textContent = "최근 업로드분(" + shortDate(latestDate) + ") " + visibleCount + "개 항목이 표시됩니다.";
         } else {
           searchStatus.textContent = "현재 " + visibleCount + "개 항목이 표시되고 있습니다.";
         }
@@ -2504,7 +2664,8 @@
 
       searchInput.addEventListener('input', applyFilterAndSearch);
 
-      // 첫 화면에서도 항목 수를 실제 값으로 계산한다(고정 문구가 낡지 않게)
+      // 최근 업데이트 표시를 먼저 만들고, 항목 수를 실제 값으로 계산한다
+      initRecent();
       applyFilterAndSearch();
     })();
   </script>
